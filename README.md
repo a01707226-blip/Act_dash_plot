@@ -1,7 +1,7 @@
 # Marvel vs. DC: calificaciones y taquilla (2004–2019)
 
 **Integrante:** Galileo Jiménez Millán
-**Matrícula:** TU_MATRICULA
+**Matrícula:** A01707226
 
 **Dataset:** https://www.kaggle.com/datasets/leonardopena/marvel-vs-dc/data
 
